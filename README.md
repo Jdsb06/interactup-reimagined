@@ -2,6 +2,8 @@
 
 A redesign concept of [interactup.in](https://interactup.in) for the InteractUp Nexus National Hackathon 2026 (Round 1), by Team JDSB.
 
+**Live:** https://jdsb06.github.io/interactup-reimagined/
+
 ```bash
 npm install
 npm run dev      # local development
